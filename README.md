@@ -1,6 +1,6 @@
 # Seven Minutes
 
-![Seven Minutes book cover](Seven-Minutes-Cover-2026.png)
+![Seven Minutes book cover](Seven-Minutes-Cover-2026-Unified-Emblem.png)
 
 Book Two in *Tales from Lex-Cybernetica*.
 
