@@ -1,5 +1,7 @@
 # Seven Minutes
 
+![Seven Minutes book cover](Seven-Minutes-Cover-2026.png)
+
 Book Two in *Tales from Lex-Cybernetica*.
 
 A legal science-fiction novel exploring SII, eHumans, bodily autonomy, Material Control, Cognitive Telemetry, and the Right to Analog.
